@@ -1,0 +1,49 @@
+{% extends "layout.njk" %}
+
+{% block content %}
+
+<!-- HERO -->
+<section class="bg-primary text-white text-center py-5 mb-5">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Delicious Food Delivered Fast 🍔</h1>
+    <p class="lead mt-3">Order your favorite meals anytime</p>
+    <a href="#" class="btn btn-light btn-lg mt-3">Explore Menu</a>
+  </div>
+</section>
+
+<!-- CARDS -->
+<div class="row g-4">
+
+  <div class="col-md-4">
+    <div class="card shadow h-100">
+      <img src="src/assets/images/burger.jpg" class="card-img-top" alt="Burger">
+      <div class="card-body text-center">
+        <h5>Cheese Burger</h5>
+        <p>Juicy grilled burger</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-4">
+    <div class="card shadow h-100">
+      <img src="src/assets/images/pizza.jpg" class="card-img-top" alt="Pizza">
+      <div class="card-body text-center">
+        <h5>Pizza</h5>
+        <p>Hot cheesy pizza</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-4">
+    <div class="card shadow h-100">
+      <img src="src/assets/images/pasta.jpg" class="card-img-top" alt="Pasta">
+      <div class="card-body text-center">
+        <h5>Pasta</h5>
+        <p>Creamy pasta</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+{% endblock %}
